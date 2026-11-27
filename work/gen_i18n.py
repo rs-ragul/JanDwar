@@ -62,12 +62,16 @@ add("on_body_0", "Tell JanDwar about yourself in your own words. It listens, und
 add("on_title_1", "Matched to real NSQF courses", "உண்மையான NSQF பயிற்சிகளுடன் பொருத்தம்",
     "असली NSQF कोर्स से मिलान", "నిజమైన NSQF కోర్సులతో సరిపోలిక",
     "ನಿಜವಾದ NSQF ಕೋರ್ಸ್‌ಗಳಿಗೆ ಹೊಂದಾಣಿಕೆ", "യഥാർത്ഥ NSQF കോഴ്‌സുകളുമായി പൊരുത്തം")
-add("on_body_1", "516 qualification packs, PM-AJAY funding rules and your district's verified centres — all inside the app.",
-    "516 தகுதி தொகுப்புகள், PM-AJAY நிதி விதிகள், உங்கள் மாவட்ட சரிபார்க்கப்பட்ட மையங்கள் — அனைத்தும் செயலிக்குள்.",
-    "516 क्वालिफिकेशन पैक, PM-AJAY नियम और आपके जिले के सत्यापित केंद्र — सब ऐप में।",
-    "516 అర్హత ప్యాక్‌లు, PM-AJAY నిబంధనలు, మీ జిల్లా కేంద్రాలు — అన్నీ యాప్‌లో.",
-    "516 ಅರ್ಹತಾ ಪ್ಯಾಕ್‌ಗಳು, PM-AJAY ನಿಯಮಗಳು, ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಕೇಂದ್ರಗಳು — ಎಲ್ಲವೂ ಆ್ಯಪ್‌ನಲ್ಲಿ.",
-    "516 യോഗ്യതാ പായ്ക്കുകൾ, PM-AJAY നിയമങ്ങൾ, നിങ്ങളുടെ ജില്ലയിലെ കേന്ദ്രങ്ങൾ — എല്ലാം ആപ്പിൽ.")
+# %1 is substituted at render time with the live role count from the
+# catalogue. It used to read "516" and silently went stale the moment the
+# catalogue was re-filtered to 476 -- the home screen then showed 476 in a
+# stat tile and 516 in the copy two cards above it.
+add("on_body_1", "%1 qualification packs, PM-AJAY funding rules and your district's verified centres — all inside the app.",
+    "%1 தகுதி தொகுப்புகள், PM-AJAY நிதி விதிகள், உங்கள் மாவட்ட சரிபார்க்கப்பட்ட மையங்கள் — அனைத்தும் செயலிக்குள்.",
+    "%1 क्वालिफिकेशन पैक, PM-AJAY नियम और आपके जिले के सत्यापित केंद्र — सब ऐप में।",
+    "%1 అర్హత ప్యాక్‌లు, PM-AJAY నిబంధనలు, మీ జిల్లా కేంద్రాలు — అన్నీ యాప్‌లో.",
+    "%1 ಅರ್ಹತಾ ಪ್ಯಾಕ್‌ಗಳು, PM-AJAY ನಿಯಮಗಳು, ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಕೇಂದ್ರಗಳು — ಎಲ್ಲವೂ ಆ್ಯಪ್‌ನಲ್ಲಿ.",
+    "%1 യോഗ്യതാ പായ്ക്കുകൾ, PM-AJAY നിയമങ്ങൾ, നിങ്ങളുടെ ജില്ലയിലെ കേന്ദ്രങ്ങൾ — എല്ലാം ആപ്പിൽ.")
 add("on_title_2", "Works without internet", "இணையம் இல்லாமல் வேலை செய்யும்",
     "बिना इंटरनेट भी चलता है", "ఇంటర్నెట్ లేకుండా పనిచేస్తుంది",
     "ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ", "ഇന്റർനെറ്റ് ഇല്ലാതെ പ്രവർത്തിക്കും")
@@ -97,22 +101,24 @@ add("card_voice_action", "Start talking", "பேச தொடங்கு", "�
     "ಮಾತನಾಡಲು ಪ್ರಾರಂಭಿಸಿ", "സംസാരിച്ചു തുടങ്ങുക")
 add("card_form_title", "Answer by tapping", "தட்டி பதில் சொல்லுங்கள்", "छूकर जवाब दें",
     "తాకి సమాధానం ఇవ్వండి", "ಸ್ಪರ್ಶಿಸಿ ಉತ್ತರಿಸಿ", "തൊട്ട് ഉത്തരം നൽകുക")
-add("card_form_sub", "Five simple questions with big buttons.",
-    "பெரிய பொத்தான்களுடன் ஐந்து எளிய கேள்விகள்.",
-    "बड़े बटन के साथ पाँच आसान सवाल।",
-    "పెద్ద బటన్లతో ఐదు సులభమైన ప్రశ్నలు.",
-    "ದೊಡ್ಡ ಬಟನ್‌ಗಳೊಂದಿಗೆ ಐದು ಸುಲಭ ಪ್ರಶ್ನೆಗಳು.",
-    "വലിയ ബട്ടണുകളുള്ള അഞ്ച് എളുപ്പ ചോദ്യങ്ങൾ.")
+# %1 is INTAKE_STEPS from IntakeScreen.kt. Hardcoding the word "five" was
+# wrong -- the tap flow has had six steps since STATE became its own slot.
+add("card_form_sub", "%1 simple questions with big buttons.",
+    "பெரிய பொத்தான்களுடன் %1 எளிய கேள்விகள்.",
+    "बड़े बटन के साथ %1 आसान सवाल।",
+    "పెద్ద బటన్లతో %1 సులభమైన ప్రశ్నలు.",
+    "ದೊಡ್ಡ ಬಟನ್‌ಗಳೊಂದಿಗೆ %1 ಸುಲಭ ಪ್ರಶ್ನೆಗಳು.",
+    "വലിയ ബട്ടണുകളുള്ള %1 എളുപ്പ ചോദ്യങ്ങൾ.")
 add("card_form_action", "Find my options", "என் வாய்ப்புகளை காட்டு", "मेरे विकल्प दिखाएँ",
     "నా అవకాశాలు చూపించు", "ನನ್ನ ಅವಕಾಶಗಳನ್ನು ತೋರಿಸಿ", "എന്റെ അവസരങ്ങൾ കാണിക്കുക")
 add("card_browse_title", "Browse all courses", "அனைத்து பயிற்சிகளையும் பார்", "सभी कोर्स देखें",
     "అన్ని కోర్సులు చూడండి", "ಎಲ್ಲಾ ಕೋರ್ಸ್‌ಗಳನ್ನು ನೋಡಿ", "എല്ലാ കോഴ്‌സുകളും കാണുക")
-add("card_browse_sub", "Explore all 516 NSQF qualification packs offline.",
-    "516 NSQF தொகுப்புகளையும் இணையம் இல்லாமல் பாருங்கள்.",
-    "सभी 516 NSQF पैक ऑफलाइन देखें।",
-    "516 NSQF ప్యాక్‌లను ఆఫ్‌లైన్‌లో చూడండి.",
-    "516 NSQF ಪ್ಯಾಕ್‌ಗಳನ್ನು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ನೋಡಿ.",
-    "516 NSQF പായ്ക്കുകൾ ഓഫ്‌ലൈനിൽ കാണുക.")
+add("card_browse_sub", "Explore all %1 NSQF qualification packs offline.",
+    "%1 NSQF தொகுப்புகளையும் இணையம் இல்லாமல் பாருங்கள்.",
+    "सभी %1 NSQF पैक ऑफलाइन देखें।",
+    "%1 NSQF ప్యాక్‌లను ఆఫ్‌లైన్‌లో చూడండి.",
+    "%1 NSQF ಪ್ಯಾಕ್‌ಗಳನ್ನು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ನೋಡಿ.",
+    "%1 NSQF പായ്ക്കുകൾ ഓഫ്‌ലൈനിൽ കാണുക.")
 add("card_browse_action", "See all courses", "அனைத்தையும் பார்", "सभी देखें", "అన్నీ చూడండి",
     "ಎಲ್ಲವನ್ನೂ ನೋಡಿ", "എല്ലാം കാണുക")
 add("stat_roles", "NSQF roles", "NSQF பணிகள்", "NSQF भूमिकाएँ", "NSQF పాత్రలు",
@@ -500,9 +506,14 @@ out = {
     },
 }
 
-path = "/home/user/JanDwar/app/src/main/assets/i18n.json"
+# Relative to this file, so the generator works from any checkout and any cwd.
+# It used to be an absolute /home/user path, which silently wrote nothing
+# useful on anybody else's machine.
+import pathlib
+path = (pathlib.Path(__file__).resolve().parent.parent
+        / "app" / "src" / "main" / "assets" / "i18n.json")
 with open(path, "w", encoding="utf-8") as f:
-    json.dump(out, f, ensure_ascii=False, indent=1)
+    json.dump(out, f, ensure_ascii=False, indent=3)
 
 print("keys per language:", len(T))
 print("total strings:", len(T) * 6)

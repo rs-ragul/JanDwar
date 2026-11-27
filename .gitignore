@@ -17,6 +17,19 @@ captures/
 /hs_err_pid*.log
 /replay_pid*.log
 
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ── Secrets, again ─────────────────────────────────────────────────────────
+# The server reads every credential from the environment (see app/config.py),
+# so a .env must never be committed.
+.env
+.env.*
+!.env.example
+
 # ── IDE ────────────────────────────────────────────────────────────────────
 *.iml
 .idea/

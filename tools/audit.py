@@ -91,6 +91,24 @@ empty = [(l, k) for l, v in i18n["strings"].items() for k, s in v.items()
          if not str(s).strip()]
 check("no empty i18n strings", not empty, f"{len(empty)} empty")
 
+# A catalogue count written into UI copy goes stale silently. The home screen
+# once read "all 516 NSQF qualification packs" in a card while the stat tile
+# two rows below it, computed from the same assets, read 476. Counts must be
+# substituted at render time, never typed into a string.
+TEMPLATED = {"on_body_1": "catalogue size",
+             "card_browse_sub": "catalogue size",
+             "card_form_sub": "INTAKE_STEPS"}
+notemplated = [(k, l) for k, why in TEMPLATED.items()
+               for l, v in i18n["strings"].items() if "%1" not in v.get(k, "")]
+check("counts in UI copy are substituted, not typed", not notemplated,
+      f"{len(TEMPLATED)} keys x {len(i18n['strings'])} langs"
+      if not notemplated else f"missing %1 in {notemplated[:4]}")
+
+STALE_COUNTS = ("516", "540", "187", "185", "20 verified")
+stale = [(l, k, n) for l, v in i18n["strings"].items() for k, s in v.items()
+         for n in STALE_COUNTS if n in str(s)]
+check("no superseded counts in UI copy", not stale, f"{stale[:3] or 'clean'}")
+
 lex = json.load(open(A / "lexicon.json", encoding="utf-8"))["forms"]
 check("lexicon", sum(len(v) for v in lex.values()) == 3596,
       f"{sum(len(v) for v in lex.values())} forms / {len(lex)} categories")

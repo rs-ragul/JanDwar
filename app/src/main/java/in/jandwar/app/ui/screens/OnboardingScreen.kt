@@ -147,7 +147,11 @@ fun OnboardingScreen(
                 )
                 Spacer(Modifier.height(14.dp))
                 Text(
-                    text = viewModel.tr("on_body_$index"),
+                    // on_body_1 carries a %1 placeholder for the catalogue
+                    // size. Substituting keeps it honest when the catalogue
+                    // is re-filtered; .replace is a no-op on the other pages.
+                    text = viewModel.tr("on_body_$index")
+                        .replace("%1", viewModel.totalRoleCount().toString()),
                     style = MaterialTheme.typography.bodyLarge,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     textAlign = TextAlign.Center,

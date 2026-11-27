@@ -63,7 +63,16 @@ import `in`.jandwar.app.ui.components.SelectChip
 import `in`.jandwar.app.ui.components.StepProgress
 import `in`.jandwar.app.ui.viewmodel.AppViewModel
 
-private const val STEPS = 6
+/**
+ * Number of steps in the tap-based intake.
+ *
+ * Internal rather than private because the home screen's "answer by tapping"
+ * card quotes this number in its subtitle. It used to say "five" in copy
+ * while this said six.
+ */
+internal const val INTAKE_STEPS = 6
+
+private const val STEPS = INTAKE_STEPS
 
 @Composable
 fun IntakeScreen(

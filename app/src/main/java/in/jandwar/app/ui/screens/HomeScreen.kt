@@ -126,7 +126,13 @@ fun HomeScreen(
             item {
                 ActionCard(
                     title = viewModel.tr("card_form_title"),
-                    subtitle = viewModel.tr("card_form_sub"),
+                    // Both of these counts are substituted, never written into
+                    // the copy. The subtitle used to read "Five simple
+                    // questions" and "all 516 NSQF qualification packs" while
+                    // the stat tiles directly below showed six steps and 476
+                    // roles.
+                    subtitle = viewModel.tr("card_form_sub")
+                        .replace("%1", INTAKE_STEPS.toString()),
                     action = viewModel.tr("card_form_action"),
                     icon = Icons.Rounded.TouchApp,
                     tint = BrandSaffron,
@@ -137,7 +143,8 @@ fun HomeScreen(
             item {
                 ActionCard(
                     title = viewModel.tr("card_browse_title"),
-                    subtitle = viewModel.tr("card_browse_sub"),
+                    subtitle = viewModel.tr("card_browse_sub")
+                        .replace("%1", roleCount.toString()),
                     action = viewModel.tr("card_browse_action"),
                     icon = Icons.Rounded.MenuBook,
                     tint = BrandIndigo,

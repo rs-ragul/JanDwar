@@ -471,7 +471,7 @@ class OnDeviceNlu @Inject constructor(
         "Chittoor" to listOf("చిత్తూరు", "chittor"),
         "Dr. B.R. Ambedkar Konaseema" to listOf("కోనసీమ", "konaseema", "amalapuram"),
         "East Godavari" to listOf("తూర్పు గోదావరి", "rajahmundry", "rajamahendravaram"),
-        "Eluru" to listOf("ఏలూరు"),
+        "Eluru" to listOf("ఏలూరు", "పోలవరం", "polavaram town"),
         "Guntur" to listOf("గుంటూరు"),
         "Kakinada" to listOf("కాకినాడ"),
         "Krishna" to listOf("కృష్ణా", "machilipatnam", "bandar"),
@@ -481,7 +481,13 @@ class OnDeviceNlu @Inject constructor(
         "Nandyal" to listOf("నంద్యాల", "nandyala"),
         "Palnadu" to listOf("పల్నాడు", "narasaraopet"),
         "Parvathipuram Manyam" to listOf("పార్వతీపురం మన్యం", "parvathipuram"),
-        "Polavaram" to listOf("పోలవరం"),
+        // The *town* of Polavaram is in Eluru district and stayed there when
+        // the new district was notified on 31 Dec 2025 -- the district is named
+        // after the Polavaram Project, not the town, and its headquarters is
+        // Rampachodavaram (carved out of Alluri Sitharama Raju). So the Telugu
+        // town form belongs to Eluru, and the district is reached by the names
+        // its residents actually use: its HQ and its two revenue divisions.
+        "Polavaram" to listOf("రంపచోడవరం", "rampachodavaram", "చింతూరు", "chinturu"),
         "Prakasam" to listOf("ప్రకాశం", "ongole"),
         "Sri Potti Sriramulu Nellore" to listOf("నెల్లూరు", "nellore"),
         "Sri Sathya Sai" to listOf("శ్రీ సత్యసాయి", "puttaparthi", "sathya sai"),

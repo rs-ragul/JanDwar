@@ -178,7 +178,7 @@ DISTRICT_ALIASES = {
     "Chittoor": ["చిత్తూరు", "chittor"],
     "Dr. B.R. Ambedkar Konaseema": ["కోనసీమ", "konaseema", "amalapuram"],
     "East Godavari": ["తూర్పు గోదావరి", "rajahmundry", "rajamahendravaram"],
-    "Eluru": ["ఏలూరు"],
+    "Eluru": ["ఏలూరు", "పోలవరం", "polavaram town"],
     "Guntur": ["గుంటూరు"],
     "Kakinada": ["కాకినాడ"],
     "Krishna": ["కృష్ణా", "machilipatnam", "bandar"],
@@ -188,7 +188,13 @@ DISTRICT_ALIASES = {
     "Nandyal": ["నంద్యాల", "nandyala"],
     "Palnadu": ["పల్నాడు", "narasaraopet"],
     "Parvathipuram Manyam": ["పార్వతీపురం మన్యం", "parvathipuram"],
-    "Polavaram": ["పోలవరం"],
+    # The *town* of Polavaram is in Eluru district and stayed there when the
+    # new district was notified on 31 Dec 2025 -- the district is named after
+    # the Polavaram Project, not the town, and its headquarters is
+    # Rampachodavaram (carved out of Alluri Sitharama Raju). So the Telugu
+    # town form belongs to Eluru, and the district is reached by the names
+    # its residents actually use: its HQ and its two revenue divisions.
+    "Polavaram": ["రంపచోడవరం", "rampachodavaram", "చింతూరు", "chinturu"],
     "Prakasam": ["ప్రకాశం", "ongole"],
     "Sri Potti Sriramulu Nellore": ["నెల్లూరు", "nellore"],
     "Sri Sathya Sai": ["శ్రీ సత్యసాయి", "puttaparthi", "sathya sai"],
