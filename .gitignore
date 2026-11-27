@@ -12,6 +12,11 @@ app/build/
 captures/
 .cxx/
 
+# Local legacy catalogue copies and JVM crash reports
+/data/
+/hs_err_pid*.log
+/replay_pid*.log
+
 # ── IDE ────────────────────────────────────────────────────────────────────
 *.iml
 .idea/
